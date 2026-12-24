@@ -1,0 +1,17 @@
+{
+  "name": "research-kit",
+  "displayName": "Research Kit",
+  "version": "1.0.0",
+  "description": "面向日常科研与工程的精简版 Agent Skills 套件：融合 Matt Pocock 与 pstack 高性价比能力，提供单一路由入口 research-mode、防淹没学习模式 learn-mode 与轻量科研工作流闸门规则。",
+  "author": {
+    "name": "nathanshang",
+    "url": "https://github.com/nathanshang"
+  },
+  "homepage": "https://github.com/nathanshang/research-kit",
+  "repository": "https://github.com/nathanshang/research-kit",
+  "suggestedPrompts": [
+    "按科研模式走：帮我梳理这个新课题的实验方案与验证指标",
+    "按科研模式走：检查我这组消融实验指标有没有假阳性或数据泄漏风险",
+    "帮我系统理解 LPIPS 的原理与数学公式，以及它和 PSNR 的异同"
+  ]
+}
